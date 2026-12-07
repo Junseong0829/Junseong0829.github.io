@@ -130,7 +130,7 @@ export const awards: Entry[] = [
 
 export const projects: Entry[] = [
   {
-    period: "Dec 2025 – Present",
+    period: "Mar 2026 – Dec 2026",
     title: "GIST Chatbot",
     icon: "/gist-chatbot.png",
     meta: "GSA Infoteam · Frontend",
