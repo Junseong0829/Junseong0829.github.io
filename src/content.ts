@@ -13,6 +13,8 @@ export type Entry = {
   meta?: string;
   detail?: string;
   links?: Link[];
+  /** 제목 앞에 붙는 작은 아이콘 이미지 경로. */
+  icon?: string;
   todo?: boolean;
 };
 
@@ -130,6 +132,7 @@ export const projects: Entry[] = [
   {
     period: "Dec 2025 – Present",
     title: "GIST Chatbot",
+    icon: "/gist-chatbot.png",
     meta: "GSA Infoteam · Frontend",
     detail:
       "An embeddable chatbot widget for GIST web services, installed with a single script tag.",

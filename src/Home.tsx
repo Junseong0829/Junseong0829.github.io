@@ -196,6 +196,14 @@ function Section({
             <div>
               <p className="font-medium text-(--ink)">
                 <span className={entry.todo ? "todo" : undefined}>
+                  {entry.icon && (
+                    <img
+                      src={entry.icon}
+                      alt=""
+                      aria-hidden="true"
+                      className="mr-[0.3em] inline-block h-[1em] w-auto align-[-0.15em]"
+                    />
+                  )}
                   {entry.href ? (
                     <TextLink href={entry.href}>{entry.title}</TextLink>
                   ) : (
