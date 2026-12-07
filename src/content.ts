@@ -149,7 +149,6 @@ export const projects: Entry[] = [
     detail: "A cafeteria menu service for the GIST community.",
     links: [
       { label: "Code", href: "https://github.com/School-meal-lover/frontend" },
-      { label: "Site", href: "https://grrrr.me" },
     ],
   },
 ];
