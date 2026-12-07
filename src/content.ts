@@ -141,4 +141,15 @@ export const projects: Entry[] = [
       { label: "Site", href: "https://chatbot.gistory.me" },
     ],
   },
+  {
+    period: "Apr 2025 – Dec 2025",
+    title: "Grrrr (꼬르륵)",
+    icon: "/grrrr.svg",
+    meta: "GSA Infoteam · Frontend",
+    detail: "A cafeteria menu service for the GIST community.",
+    links: [
+      { label: "Code", href: "https://github.com/School-meal-lover/frontend" },
+      { label: "Site", href: "https://grrrr.me" },
+    ],
+  },
 ];
